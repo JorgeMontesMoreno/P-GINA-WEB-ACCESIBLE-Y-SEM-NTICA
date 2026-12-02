@@ -45,20 +45,48 @@ button {
     cursor: pointer;
 }
 
-header{
+body{
     display:grid;
-    grid-template-columns:1fr;
+    grid-template-areas:
+    "header         header"
+    "menu-principal menu-principal"
+    "main           aside1"
+    "main           aside2"
+    "footer         footer";
+}
+
+header{
+    grid-area: header;
+}
+
+#menu-principal{
+    grid-area: menu-principal;
+}
+
+main{
+    grid-area: main;
+}
+
+.aside1{
+    grid-area: aside1;
+}
+
+.aside2{
+    grid-area: aside2;
+}
+
+footer{
+    grid-area: footer;
 }
 
 .explicacion{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 40px;
 }
 
-.text-header{
-    border-collapse: collapse;
+.explicacion p{
+    text-align:center;
     border: 1px solid rgb(255, 255, 255);
     padding: 10px;
 }
