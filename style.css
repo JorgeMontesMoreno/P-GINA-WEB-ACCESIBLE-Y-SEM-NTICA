@@ -126,10 +126,10 @@ footer{
 .lista-artistas{
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 18px;
+    max-width: 950px;
+    margin: 0 auto;
 }
-
-
 
 .artista{
     margin: auto;
