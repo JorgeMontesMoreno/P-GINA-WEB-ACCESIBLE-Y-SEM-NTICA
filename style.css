@@ -159,3 +159,23 @@ footer{
     border-radius: 10px;
     padding: 5px;
 }
+
+.aside1{
+    display: grid;
+}
+
+#recomendaciones{
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.aside2{
+    display: grid;
+}
+
+#informacion{
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 20px;
+}
