@@ -181,3 +181,14 @@ footer{
     padding: 20px;
     align-self:start;
 }
+
+caption{
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+}
+
+tr:hover{
+    background-color: rgb(137, 150, 156);
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
